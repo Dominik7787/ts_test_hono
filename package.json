@@ -1,0 +1,16 @@
+{
+  "name": "hono-worker-example",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/index.ts --bundle --format=esm --outfile=dist/worker.mjs --target=es2022 --minify"
+  },
+  "dependencies": {
+    "hono": "^4"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24",
+    "typescript": "^5"
+  }
+}
